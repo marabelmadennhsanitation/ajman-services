@@ -55,6 +55,11 @@
 - [تسليم الشقق المستأجرة \| Rental apartment maintenance handover](https://mustafahhvghmu-lmpoq.wordpress.com/2026/12/27/ajman-rental-apartment-maintenance-handover/): وثّق الحالة قبل التسليم، واتفق على المسؤولية مع مدير العقار.
 - [رطوبة الفلل والأخشاب \| Villa moisture and termite checklist](https://mustafahhvghmu-lmpoq.wordpress.com/2026/12/27/ajman-villa-moisture-timber-termite-checklist/): صوّر العلامات وأبلغ الفني عن موضعها بدلاً من إزالة الدليل قبل الفحص.
 
+## Social learning resources | منشورات توعوية مرتبطة بعجمان
+
+- [Tumblr: تنظيف بالوعات عجمان / Ajman drain cleaning](https://www.tumblr.com/marabelmadennh/837103733682929665) — منشور عن خدمة تنظيف المصارف والبالوعات. A short service-related post on drain and gully cleaning.
+- [Bluesky: معالجة روائح المجاري في عجمان / Sewer odour assessment](https://bsky.app/profile/did:plc:isajpcu6ihrqrneuv7xx3hcc/post/3n5nf7xbnvi2s) — منشور عن معالجة روائح الصرف الصحي في عجمان مع رابط الخدمة. A local overview of sewer odour assessment with a service reference.
+
 ## English reading paths
 
 - [Drain unblocking and cleaning](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-english-drain-unblocking-cleaning/): compare a fixture-level blockage with multiple affected fixtures.
