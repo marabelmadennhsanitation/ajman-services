@@ -37,6 +37,8 @@
 
 ## Area matrix | مداخل الأدلة المحلية
 
+[دليل المناطق المستقل ومصفوفة اختيار الخدمة / Detailed area directory and symptom selector](AREA-DIRECTORY.md)
+
 | المنطقة / Area | دليل العقار | الصرف / Drainage case | الآفات / Pest case |
 | --- | --- | --- | --- |
 | الجرف / Al Jurf | [دليل العقارات التجارية](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-al-jurf-commercial-services/) | [مصارف المطابخ والخدمات](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-drain-cleaning/) | [مراقبة الصراصير](https://mustafahhvghmu-lmpoq.wordpress.com/ajman-cockroach-control/) |
