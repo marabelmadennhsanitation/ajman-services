@@ -83,3 +83,14 @@
 - [YouTube – أعمال ميدانية وقناة التوعية](https://www.youtube.com/@marabalmadenh)
 
 **Maintenance note:** This repository preserves direct official source links rather than re-publishing complete WordPress articles. It does not assert a ranking, indexing status, licence, branch location, or guaranteed response time. Last directory review: 2026-12-28 (UAE).
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — عجمان: فحص التصريف قبل الاستلام وبعد الانتقال](https://www.reddit.com/user/maribsanitation1/comments/1yvqjex/)
+- [Reddit — عجمان: تمييز تلف الخشب والرطوبة](https://www.reddit.com/user/maribsanitation1/comments/1yuk38x/)
+- [TikTok — تسليك المجاري في عجمان](https://www.tiktok.com/@marab_elmadennh_ph/video/7724809589480295700)
+- [X — تكرار انسداد بالوعة الحمام في عجمان](https://x.com/i/status/2137965822928925005)
+- [X — فحص النمل الأبيض في عجمان](https://x.com/i/status/2138221283934683515)
