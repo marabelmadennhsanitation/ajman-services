@@ -94,3 +94,5 @@
 - [TikTok — تسليك المجاري في عجمان](https://www.tiktok.com/@marab_elmadennh_ph/video/7724809589480295700)
 - [X — تكرار انسداد بالوعة الحمام في عجمان](https://x.com/i/status/2137965822928925005)
 - [X — فحص النمل الأبيض في عجمان](https://x.com/i/status/2138221283934683515)
+
+- [LinkedIn — سجل معاينة روائح المجاري في أبوظبي وعجمان](https://www.linkedin.com/feed/update/urn:li:share:7542900159865647104)
